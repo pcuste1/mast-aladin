@@ -117,6 +117,9 @@ class MastAladin(Aladin, DelayUntilRendered, AIDA):
         # default survey is DSS served via AWS S3:
         kwargs.setdefault('survey', stpubdata_DSS_url)
 
+        # default selection mode control is enabled:
+        kwargs.setdefault('showSelectionModeControl', True)
+
         # set ICRSd as the default visible coordinate system
         # in aladin-lite:
         kwargs.setdefault('coo_frame', 'ICRSd')
