@@ -120,6 +120,10 @@ class MastAladin(Aladin, DelayUntilRendered, AIDA):
         # default selection mode control is enabled:
         kwargs.setdefault('showSelectionModeControl', True)
 
+        # set default selection mode to 'skewer'
+        if 'selection_mode' not in kwargs and 'selectionMode' not in kwargs:
+            kwargs['selection_mode'] = 'skewer'
+
         # set ICRSd as the default visible coordinate system
         # in aladin-lite:
         kwargs.setdefault('coo_frame', 'ICRSd')
